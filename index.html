@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>revoU</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Tailwind CSS CDN -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <!-- header section -->
+     <header>
+        <h1 class="Text-2xl font-bold pb-5">Todo List Apps</h1>
+     </header>
+
+    <!-- main content goes here -->
+      <main>
+        <!-- form section -->
+        <section class="form section">
+            <form id="todo-form">
+                <input type="text" class="border rounded p-2" id="todo-input" placeholder="Enter a new todo" required>
+                <input type="date" class="border rounded p-2" id="todo-date" placeholder="Enter due Date">
+                <button type="button" onclick="addTodo();" class="border rounded p-2 bg-green-500 text-white">Add Todo</button>
+            </form>
+        </section>
+
+        <section class="flex pt-2 justify-between">
+          <!-- filter options -->
+          <button class="border rounded p-2 bg-blue-500 text-white">Filter Todos</button>
+          <!-- clear all button -->
+           <button class="border rounded p-2 bg-red-500 text-white">Clear All Todos</button>
+        </section>
+
+        <!-- Todo List Section -->
+         <section class="pt-2">
+          <header>
+            <h1 class="text-2xl font-semibold">List of Todos</h1>
+          </header>
+
+          <ul class="pt-2" id="todo-list">
+            <!-- Todo items will be dynamically added here -->
+            <li>No Todos Available</li>
+          </ul>
+         </section>
+ 
+      </main>
+       
+        <!-- footer section -->
+      <footer class="pt-5">
+        <p>&copy; 2025 Todo List Yama Apps</p>
+      </footer>
+      <!-- link to external JavaScript file -->
+      <script src="js/script.js"></script>
+</body>
+</html>
